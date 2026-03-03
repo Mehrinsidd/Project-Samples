@@ -1,20 +1,48 @@
-# My-Money-Manager
-**Overview**  
-A personal finance tracker web application that helps college students build smarter spending habits for life beyond graduation. Users can input their spendings and get a weekly spending analysis, as well as see if they are on track with their self-set monthly budget. The website includes navigation buttons to access the different pages. The Data Input page allows users to set their monthly budget and input their expenses. The Dashboard Page provides a visual representation of the user's spending over a week.  
+# My-Money-Manager (Showcase Version)
 
+## Overview
+My-Money-Manager is a personal finance tracker web application designed to help college students manage their spending habits and build smarter budgeting routines. The platform allows users to input daily expenses, track weekly spending patterns, and visualize progress toward a self-set monthly budget.
 
-**Instructions**  
-1. Clone project folder in preferred IDE and directory with the following command in the terminal: "git clone https://github.com/cheriansasha/My-Money-Manager.git".
-2. Connect to MongoDB locally in MongoDB Compass.
-3. Run the server in the project with the following command in the terminal: "node serverMyMoney.js".
-4. Navigate to the Data Input page and input the values from the "myMoneyDB.datas.json" file, using the "MonthlyBudget", "Day", "Amount", and "Item" fields. The monthly budget only needs to be inputted once. Make sure to click the "Set Budget" button after inputting the monthly budget and to click the "Add expense" button for each new expense inputted. Once all 7 items are listed, navigate to MongoDB Compass and refresh databases. You should see a new database titled "myMoneyDB" show up with a "datas" collection. The 7 entries should be listed here.
-6. Navigate to the Dashboard page. The page is initially empty. Click on the "Import Expenses" button. The page should now have the graph and chart filled in with the data from the MongoDB database that was inputted. Hover over the charts to get specific details. 
+The project consists of multiple interactive pages, including:
+- **Home Page** – Navigation and overview  
+- **Input Page** – Users enter daily spending and monthly budget  
+- **Dashboard Page** – Visual summary of weekly spending trends  
 
+This is a **showcase version** of the project created for portfolio and review purposes. Full source code remains private to maintain academic integrity requirements, but the overview and project structure are included below.
 
-**Team Members and Contributions**  
-All members contributed to the Home page, CSS styling, and final presentation slides.  
-Sasha Cherian: Worked on the HTML and JS for Data Input page.
-Hasita Geddada: Worked on the database integration with MongoDB involving the Data Input and Dashboard HTML and JS files.
-Manusri Vemulapalli: Worked on the Data Input page and database integration with MongoDB.  
-Mehrin Siddiqui: Worked on the HTML and JS for Dashboard page.
+---
 
+## Key Features
+- User-friendly interface for entering expenses  
+- Weekly spending analytics  
+- Monthly budget tracking  
+- Interactive dashboard displaying trends and summaries  
+- Basic data persistence using JSON and MongoDB (in full version)
+
+---
+
+## My Contributions
+In this group project, I contributed to:
+
+- Building the **HTML structure** for the Home, Input, and Dashboard pages  
+- Implementing the **JavaScript logic** for handling user inputs and updating the UI  
+- Generating and refining functions using **Claude Code** to debug, improve readability, and validate workflow logic  
+- Integrating front-end components with data storage files (JSON format)  
+- Testing, troubleshooting, and ensuring smooth navigation and user flow  
+
+---
+
+## Technologies Used
+- HTML, CSS  
+- JavaScript  
+- JSON for data storage (full version)  
+- MongoDB (full version)  
+- Generative AI tools: **Claude Code**, **OpenAI Codex**
+
+---
+
+## Notes
+This repository is intended as a **high-level project sample**.  
+The complete source code, server files, and configuration details are intentionally excluded.
+
+If additional details are needed for review, I am happy to walk through the architecture and logic.
